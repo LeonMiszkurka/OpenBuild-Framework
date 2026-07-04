@@ -1,0 +1,29 @@
+{
+    "name": "My Project",
+    "id": "com.example.myproject",
+    "version": "1.0.0",
+
+    "language": "python",
+
+    "entry": "main.py",
+
+    "python": {
+        "minimum": "3.11",
+        "recommended": "3.13"
+    },
+
+    "build": {
+        "profile": "debug",
+        "output": "build/"
+    },
+
+    "dependencies": {
+        "autoDetect": true,
+        "lockVersions": true,
+        "cache": true
+    },
+
+    "repositories": [
+        "pypi"
+    ]
+}
